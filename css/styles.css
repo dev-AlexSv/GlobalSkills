@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Ensures padding and border are included in element's total width/height */
+}
+
+/* Ensure html and body take up full viewport height */
+html, body {
+  width: 100%;
+  height: 100%;
+  font-size: 16px;
+}
+
+li {
+    list-style-type: none;
+    font-family: "OpenSansLight", 'Courier New', Courier, monospace;
+    font-size: 1.1rem;
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+li:hover {
+    background-color: gray;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+h1 {
+    text-align: center;
+    font-size: 5rem;
+    font-weight: 100;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 100;
+    display: inline-block;
+    padding: 30px;
+}
+
+.divider {
+    height: 2vw;
+}
+:root {
+    --bt-color: green;
+}
+/* Custom Selectors */
+    /* Dark Mode */
+    :root.dark-mode {
+        --bg-color: rgb(35, 35, 35);
+        --text-color: #ddd;
+        --bg-button: white;
+        --circle-position: 50px;
+
+    }
+
+    :root.light-mode {
+        --bg-color: white;
+        --bg-button: black;
+        --text-color: rgb(35, 35, 35);
+        --circle-position: 8px;
+    }
+
+/* Button Style */
+#mode-change {
+    background-color: var(--bg-button);
+    border: none;
+    border-radius: 20px;
+    width: 80px;
+    height: 40px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#toggle-circle {
+    background-color: var(--bt-color);
+    border-radius: 50%;
+    width: 26px;
+    height: 26px;
+    position: absolute;
+    top: 8px;
+    left: var(--circle-position);
+}
+
+/* Header Styles */
+
+#header {
+    position: fixed;
+    top: 0;
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 3px;
+    opacity: 0.9;
+}
+
+ul {
+    display: flex;
+    margin-left: 700px;
+    gap: 50px
+}
+
+#main-logo {
+    max-width: 15%;
+}
+
+/* Footer Styles */
+footer {
+    border-top: 2px solid black;
+    padding: 30px;
+    height: 70%;
+    width: 100%;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    position: relative;
+    color: rgb(35, 35, 35);
+    background-color: white;
+    align-items: center;
+}
+
+footer img {
+    width: 300px;
+    padding-bottom: 20px;
+}
+
+.icon-w-description {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;  
+    padding: 1px;
+}
+
+.icon-w-description img {
+    width: 20px;
+    height: auto;
+}
+
+#copyright {
+    position: absolute;
+    bottom: 0;          /* stick to bottom */
+    left: 0;            /* align to left edge */
+    width: 100%;
+    font-family: "OpenSansItalic", 'Courier New', Courier, monospace;
+    color: var(--text-color);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: var(--bg-color);
+    text-align: center;
+}
+
+.links {
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    width: 70%;
+}
+
+.links a img {
+    width: 40px;
+    height: auto;
+}
+
+.icon-w-description p {
+    font-family: "OpenSansLight", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: black;
+}
+
+.links a img {
+  transition: filter 0.3s ease;
+  color: var(--text-color);
+  background-color: white;
+}
+
+.links img:hover {
+    filter: opacity(0.3);
+}
+
+
